@@ -2,7 +2,7 @@
 
 A silly little game in Turkish, made for fun. Your number is 847, the screen says 12, and the doctor goes on writing. Drawn characters only: no blood, no weapons, no real people and no real events.
 
-**[Play it](https://burakata.github.io/sira-bende/)** on a phone, held upright, with the sound on. It swears a little.
+**[Play it](https://burakata.github.io/sira-bende/)** on a phone, held upright, with the sound on. It swears a lot, so it is for adults.
 
 Joking aside: nobody should lift a hand against a doctor. The last screen says so too.
 
